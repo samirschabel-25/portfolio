@@ -56,7 +56,7 @@ function CurriculumVitae() {
                             <h2>Kontakt</h2>
                             <p>Email: schabel.samir@gmail.com</p>
                             <p>Telefon: 017661084580</p>
-                            <p>Website: personal-website-samir.vercel.app</p>
+                            <p>Website: https://portfolio-five-liart-25.vercel.app/</p>
                         </div>
 
                         {/* SOFT SKILLS */}
