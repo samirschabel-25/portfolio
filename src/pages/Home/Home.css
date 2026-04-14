@@ -1,13 +1,37 @@
 /* =========================
-   GLOBAL
+   GLOBAL RESET
+========================= */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* WICHTIG: verhindert weißen Bereich */
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+    background: #020617;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+/* =========================
+   HOME CONTAINER (FIX!)
 ========================= */
 .home {
-    font-family: "Inter", sans-serif;
-    background: #0f172a;
+    min-height: 100vh;
+    background: #020617;
     color: #e5e7eb;
 }
 
-/* HERO */
+/* =========================
+   HERO
+========================= */
 .hero {
     min-height: 100vh;
     display: flex;
@@ -21,14 +45,32 @@
     align-items: center;
     justify-content: space-between;
     gap: 80px;
+    flex-wrap: wrap;
 }
 
-/* TEXT */
+/* =========================
+   TEXT
+========================= */
 .hero-text {
     flex: 1;
 }
 
-/* BUTTONS */
+.hero-text h1 {
+    font-size: clamp(24px, 5vw, 48px);
+}
+
+.hero-text h2 {
+    font-size: clamp(18px, 3vw, 28px);
+}
+
+.hero-text p {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+/* =========================
+   BUTTONS
+========================= */
 .hero-buttons {
     margin-top: 30px;
     display: flex;
@@ -72,7 +114,6 @@
     justify-content: center;
 }
 
-/* IMAGE */
 .main-image {
     width: 100%;
     max-height: 550px;
@@ -98,14 +139,11 @@
     text-align: center;
 }
 
-/* LOGO */
 .tech-item img {
     width: 70px;
 }
 
-/* =========================
-   9 ITEMS POSITION (40° STEP)
-========================= */
+/* DESKTOP RING */
 .tech-item:nth-child(1) { transform: rotateY(0deg) translateZ(280px); }
 .tech-item:nth-child(2) { transform: rotateY(40deg) translateZ(280px); }
 .tech-item:nth-child(3) { transform: rotateY(80deg) translateZ(280px); }
@@ -120,4 +158,102 @@
 @keyframes rotate3d {
     from { transform: rotateY(0deg); }
     to { transform: rotateY(360deg); }
+}
+
+/* =========================
+   TABLET
+========================= */
+@media (max-width: 1024px) {
+
+    .hero {
+        padding: 60px 5%;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 60px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .tech-3d-wrapper {
+        width: 350px;
+        height: 450px;
+    }
+
+    .main-image {
+        max-height: 400px;
+    }
+
+    .tech-item img {
+        width: 55px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 100vh; /* FIX statt auto */
+        padding: 40px 20px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .tech-3d-wrapper {
+        width: 260px;
+        height: 320px;
+    }
+
+    .main-image {
+        max-height: 300px;
+    }
+
+    .tech-item img {
+        width: 40px;
+    }
+
+    /* kleiner Ring */
+    .tech-item:nth-child(1) { transform: rotateY(0deg) translateZ(160px); }
+    .tech-item:nth-child(2) { transform: rotateY(40deg) translateZ(160px); }
+    .tech-item:nth-child(3) { transform: rotateY(80deg) translateZ(160px); }
+    .tech-item:nth-child(4) { transform: rotateY(120deg) translateZ(160px); }
+    .tech-item:nth-child(5) { transform: rotateY(160deg) translateZ(160px); }
+    .tech-item:nth-child(6) { transform: rotateY(200deg) translateZ(160px); }
+    .tech-item:nth-child(7) { transform: rotateY(240deg) translateZ(160px); }
+    .tech-item:nth-child(8) { transform: rotateY(280deg) translateZ(160px); }
+    .tech-item:nth-child(9) { transform: rotateY(320deg) translateZ(160px); }
+}
+
+/* =========================
+   SMALL DEVICES
+========================= */
+@media (max-width: 480px) {
+
+    .tech-3d-wrapper {
+        width: 220px;
+        height: 260px;
+    }
+
+    .main-image {
+        max-height: 240px;
+    }
+
+    .tech-item img {
+        width: 32px;
+    }
 }

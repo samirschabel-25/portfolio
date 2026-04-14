@@ -1,4 +1,111 @@
-*{
+/* =========================
+   GLOBAL RESET (EMPFOHLEN)
+========================= */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+/* =========================
+   NAVBAR BASE
+========================= */
+.custom-navbar {
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+}
+
+/* BRAND */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 20px;
+    color: #fff !important;
+}
+
+/* LINKS */
+.nav-link {
+    color: #e5e7eb !important;
+    margin-left: 15px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+/* HOVER EFFECT */
+.nav-link:hover {
+    color: #60a5fa !important;
+}
+
+/* UNDERLINE ANIMATION */
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background: #60a5fa;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* =========================
+   CONTAINER FIX
+========================= */
+.container {
+    max-width: 1200px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 991px) {
+
+    .custom-navbar {
+        padding: 10px 0;
+    }
+
+    /* CENTER MENU */
+    .navbar-collapse {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .nav-link {
+        margin: 10px 0;
+        font-size: 18px;
+    }
+
+    /* REMOVE UNDERLINE MOBILE */
+    .nav-link::after {
+        display: none;
+    }
+}
+
+/* =========================
+   SMALL DEVICES
+========================= */
+@media (max-width: 480px) {
+
+    .navbar-brand {
+        font-size: 18px;
+    }
+
+    .nav-link {
+        font-size: 16px;
+    }
 }
