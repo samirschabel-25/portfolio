@@ -92,43 +92,6 @@ function Projects() {
                         </div>
                     </div>
 
-                    {/* PROJECT 3 */}
-                    <div className="project-card">
-                        <img src="/yugioh.png" alt="Backend API" />
-
-                        <div className="project-content">
-                            <h3>Yu-Gi-Oh! Card Creator</h3>
-                            <p>
-                                Die Web-App Yu-Gi-Oh Card Creator ist ein browserbasiertes Tool,
-                                mit dem Nutzer eigene, individuell gestaltete Yu-Gi-Oh-Karten erstellen
-                                können. Dabei lassen sich typische Kartenelemente wie Name, Attribute,
-                                Effekte, Werte und Bilder frei anpassen, sodass realistisch aussehende
-                                Karten im Stil des Originals entstehen.
-
-                                Die Anwendung richtet sich vor allem an Fans des Spiels und bietet
-                                eine einfache, kreative Möglichkeit, eigene Kartenideen umzusetzen –
-                                etwa für private Sammlungen, Fan-Projekte oder zum Teilen mit anderen.
-                                Solche Tools sind generell darauf ausgelegt, Karten möglichst
-                                originalgetreu darzustellen und gleichzeitig umfangreiche
-                                Anpassungsmöglichkeiten zu bieten. Zudem besitzt die App auch eine umfangreiche
-                                Kartendatenbank, bei dem man jede bisher veröffentlichte Karte aus dem Spiel
-                                direkt einsehen kann.
-                            </p>
-
-                            <div className="tech-tags">
-                                <span>React</span>
-                                <span>Typescript</span>
-                                <span>Java</span>
-                                <span>Spring Boot</span>
-                            </div>
-
-                            <div className="project-links">
-                                <a href="https://yugiohcardcreator.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
-                                <a href="https://github.com/samirschabel-25/yugiohcardcreator" target="_blank" rel="noreferrer">GitHub</a>
-                            </div>
-                        </div>
-                    </div>
-
                 </section>
 
             </div>
