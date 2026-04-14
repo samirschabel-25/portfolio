@@ -1,0 +1,117 @@
+/* GLOBAL */
+.cv-page {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* HEADER */
+.cv-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cv-header h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #f9fafb;
+}
+
+.cv-header p {
+    font-size: 18px;
+    color: #9ca3af;
+}
+
+/* GRID */
+.cv-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cv-left,
+.cv-right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* CARDS */
+.cv-card {
+    background: #1e293b;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    transition: 0.25s;
+}
+
+.cv-card:hover {
+    transform: translateY(-4px);
+}
+
+/* TEXT */
+.cv-card h2 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.cv-card p,
+.cv-card li {
+    font-size: 14px;
+    color: #cbd5f5;
+}
+
+/* LIST */
+.cv-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.cv-card ul li {
+    padding: 6px 0;
+}
+
+/* EXPERIENCE */
+.cv-item {
+    margin-bottom: 16px;
+}
+
+.cv-item h3 {
+    color: #f1f5f9;
+}
+
+.cv-item span {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+/* SOFT SKILLS TAGS */
+.softskills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.softskill {
+    background: #334155;
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.softskill:hover {
+    background: #38bdf8;
+    color: #0f172a;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .cv-container {
+        grid-template-columns: 1fr;
+    }
+}

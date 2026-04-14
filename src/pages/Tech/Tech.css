@@ -1,0 +1,131 @@
+/* =========================
+   GLOBAL
+========================= */
+.tech-page {
+    min-height: 100vh;
+    background: #0f172a;
+    color: #e5e7eb;
+    padding: 80px 10%;
+    font-family: "Inter", sans-serif;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+.tech-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.tech-header h1 {
+    font-size: 2.8rem;
+}
+
+.tech-header p {
+    margin-top: 10px;
+    color: #94a3b8;
+    font-size: 16px;
+}
+
+
+/* =========================
+   GRID
+========================= */
+.tech-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+
+/* =========================
+   CATEGORY
+========================= */
+.tech-category h2 {
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+
+/* =========================
+   ITEMS GRID
+========================= */
+.tech-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 25px;
+}
+
+
+/* =========================
+   CARD (GLASS STYLE)
+========================= */
+.tech-card {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(10px);
+
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+/* HOVER */
+.tech-card:hover {
+    transform: translateY(-8px) scale(1.05);
+
+    border-color: #6366f1;
+
+    background: rgba(99, 102, 241, 0.12);
+
+    box-shadow:
+            0 0 25px rgba(99, 102, 241, 0.4),
+            0 0 50px rgba(99, 102, 241, 0.25);
+}
+
+
+/* =========================
+   IMAGE (GRÖßER)
+========================= */
+.tech-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 15px;
+
+    filter: drop-shadow(0 0 12px rgba(99, 102, 241, 0.7));
+}
+
+
+/* =========================
+   TEXT (GRÖßER)
+========================= */
+.tech-card p {
+    font-size: 18px;
+    font-weight: 500;
+    color: #e2e8f0;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+    .tech-page {
+        padding: 60px 5%;
+    }
+
+    .tech-card img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .tech-card p {
+        font-size: 16px;
+    }
+}

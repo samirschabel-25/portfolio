@@ -1,0 +1,126 @@
+/* =========================
+   GLOBAL
+========================= */
+.projects-page {
+    min-height: 100vh;
+    background: #0f172a;
+    color: #e5e7eb;
+    padding: 80px 10%;
+    font-family: "Inter", sans-serif;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+.projects-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.projects-header h1 {
+    font-size: 2.8rem;
+}
+
+.projects-header p {
+    margin-top: 10px;
+    color: #94a3b8;
+}
+
+
+/* =========================
+   GRID
+========================= */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+
+/* =========================
+   CARD
+========================= */
+.project-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+
+    border-radius: 16px;
+    overflow: hidden;
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    border-color: #6366f1;
+
+    box-shadow:
+            0 0 25px rgba(99, 102, 241, 0.3),
+            0 0 50px rgba(99, 102, 241, 0.2);
+}
+
+
+/* IMAGE */
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+/* =========================
+   CONTENT
+========================= */
+.project-content {
+    padding: 20px;
+}
+
+.project-content h3 {
+    margin-bottom: 10px;
+}
+
+.project-content p {
+    color: #cbd5f5;
+    font-size: 14px;
+}
+
+
+/* =========================
+   TAGS
+========================= */
+.tech-tags {
+    margin-top: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tech-tags span {
+    background: rgba(99, 102, 241, 0.2);
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+
+/* =========================
+   LINKS
+========================= */
+.project-links {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.project-links a {
+    text-decoration: none;
+    color: #6366f1;
+    font-weight: 500;
+}
+
+.project-links a:hover {
+    text-decoration: underline;
+}
