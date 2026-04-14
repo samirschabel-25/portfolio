@@ -1,6 +1,7 @@
 import React from "react";
 import "./Home.css";
 import NavBar from "../../components/NavBar/NavBar.jsx";
+import {Link} from "react-router-dom";
 
 function Home() {
     return (
@@ -23,8 +24,8 @@ function Home() {
                             </p>
 
                             <div className="hero-buttons">
-                                <a href="/projects" className="btn primary">Projekte</a>
-                                <a href="/contact" className="btn secondary">Kontakt</a>
+                                <Link to="/projects" className="btn primary">Projekte</Link>
+                                <Link to="/contact" className="btn secondary">Kontakt</Link>
                             </div>
                         </div>
 
